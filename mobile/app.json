@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "ChatterBox",
+    "slug": "chatterbox",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "chatterbox",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"],
+    "android": { "package": "dev.chatterbox.app" },
+    "ios": { "bundleIdentifier": "dev.chatterbox.app" },
+    "web": { "bundler": "metro", "output": "single" }
+  }
+}
