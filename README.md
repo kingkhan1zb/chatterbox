@@ -6,7 +6,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript)](https://www.typescriptlang.org)
 [![CI](https://github.com/kingkhan1zb/chatterbox/actions/workflows/ci.yml/badge.svg)](https://github.com/kingkhan1zb/chatterbox/actions/workflows/ci.yml)
 
-**Live:** _(pending deployment)_
+**Live:** https://chatterbox-xi-two.vercel.app
 **Repo:** https://github.com/kingkhan1zb/chatterbox
 
 A social feed and realtime chat app for web and mobile - posts, follows, notifications, typing indicators, read receipts and presence.
